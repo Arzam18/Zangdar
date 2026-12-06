@@ -45,22 +45,22 @@ bool verifParam(const std::string &name, int value, int min, int max, int step);
 
 
 // LMR Table (valeurs x100)
-PARAM(LMR_CaptureBase,      0, -100, 200);   // base -1.0 à +2.0
-PARAM(LMR_CaptureDivisor, 325,  200, 500);
-PARAM(LMR_QuietBase,      175,   75, 300);
-PARAM(LMR_QuietDivisor,   225,  150, 400);
+PARAM(LMR_CaptureBase,      4, -100, 200);   // base -1.0 à +2.0
+PARAM(LMR_CaptureDivisor, 324,  200, 500);
+PARAM(LMR_QuietBase,      173,   75, 300);
+PARAM(LMR_QuietDivisor,   245,  150, 400);
 
 //  LATE MOVE REDUCTION
-PARAM(LMR_HistReductionDivisor, 5000, 3000, 8000);
-PARAM(LMR_DeeperMargin, 43, 20, 60);
+PARAM(LMR_HistReductionDivisor, 5508, 3000, 8000);
+PARAM(LMR_DeeperMargin, 45, 20, 60);
 PARAM(LMR_DeeperScale, 2, -1, 5);
 PARAM(LMR_ShallowerMargin, 11, 0, 20);
 
 //----------------------------------------------------- Pruning
 // Futility Pruning.
-PARAM(FPMargin,                  95, 50, 150);
+PARAM(FPMargin,                  94, 50, 150);
 PARAM(FPDepth,                    8, 5, 12);
-PARAM(FPHistoryLimit,         12000, 8000, 16000);
+PARAM(FPHistoryLimit,         13814, 4000, 24000);
 PARAM(FPHistoryLimitImproving, 6000, 2000, 10000);
 
 // Static Exchange Evaluation Pruning
@@ -71,59 +71,59 @@ PARAM(SEEHistScale,     128,   64, 512);
 
 // History Pruning
 PARAM(HistoryPruningDepth,     3,   0,    6);
-PARAM(HistoryPruningScale,  4500, 2000, 6000);
+PARAM(HistoryPruningScale,  4772, 2000, 9000);
 
 //------------------------------------------------------ NMP
 //  NULL MOVE PRUNING
 PARAM(NMPDepth,     3, 0, 6);
 PARAM(NMPReduction, 4, 1, 7);
-PARAM(NMPMargin,   32, 16, 48);
-PARAM(NMPMax,     384, 350, 450);
-PARAM(NMPDivisor, 128, 64, 192);
+PARAM(NMPMargin,   34, 16, 48);
+PARAM(NMPMax,     392, 350, 450);
+PARAM(NMPDivisor, 121, 64, 192);
 
 //  ProbCut
 PARAM(ProbCutDepth,     5, 1, 8);
-PARAM(ProbCutMargin,  100, 50, 200);
+PARAM(ProbCutMargin,  101, 50, 200);
 PARAM(ProbcutReduction, 4, 1, 7);
-PARAM(ProbCutSeeScale, 16, 4, 24);     // seuil SEE = (betaCut - eval) * scale / 16
+PARAM(ProbCutSeeScale, 15, 4, 24);     // seuil SEE = (betaCut - eval) * scale / 16
 
 //  RAZORING
 PARAM(RazoringDepth,    3, 0, 6);
-PARAM(RazoringMargin, 200, 100, 300);
+PARAM(RazoringMargin, 193, 100, 300);
 
 //  STATIC NULL MOVE PRUNING ou aussi REVERSE FUTILITY PRUNING
 PARAM(SNMPDepth,                6,   2,  10);
-PARAM(SNMPMargin,              70,  50, 100);
-PARAM(SNMPCorrplexityScale,    30,   0, 128);
+PARAM(SNMPMargin,              69,  50, 100);
+PARAM(SNMPCorrplexityScale,    31,   0, 128);
 
 // Correction History (constantes de Halogen)
-PARAM(PawnCorrScale,         109,   64,  256);
-PARAM(PawnCorrMax,            63,   32,  128);
-PARAM(NonPawnCorrScale,      126,   64,  256);
-PARAM(NonPawnCorrMax,         76,   32,  128);
+PARAM(PawnCorrScale,         111,   64,  256);
+PARAM(PawnCorrMax,            62,   32,  128);
+PARAM(NonPawnCorrScale,      121,   64,  256);
+PARAM(NonPawnCorrMax,         71,   32,  128);
 
 //-------------------------------------------- Bonus de l'history
 // History
-PARAM(HistoryBonusScale,    364,  128,  512);
+PARAM(HistoryBonusScale,    382,  128,  512);
 PARAM(HistoryBonusOffset,   -66, -128,  128);
-PARAM(HistoryBonusMax,     1882, 1024, 4096);
+PARAM(HistoryBonusMax,     2081, 1024, 4096);
 
-PARAM(HistoryMalusScale,    364,  128,  512);
+PARAM(HistoryMalusScale,    339,  128,  512);
 PARAM(HistoryMalusOffset,   -66, -128,  128);
-PARAM(HistoryMalusMax,     1882, 1024, 4096);
+PARAM(HistoryMalusMax,     1633, 1024, 4096);
 
-PARAM(FailLowMainHistCoef,   70,    0,  256);   // Bonus au coup adverse précédent sur fail low (constante de Clover, sur 128)
+PARAM(FailLowMainHistCoef,   71,    0,  256);   // Bonus au coup adverse précédent sur fail low (constante de Clover, sur 128)
 
 //-------------------------------------------- Autres
 
 // Aspiration Window
-PARAM(AspirationWindowsDepth,    6, 3, 10);
-PARAM(AspirationWindowsInitial, 12, 5, 30);
-PARAM(AspirationWindowsDelta,   16, 8, 40);
-PARAM(AspirationWindowsExpand, 6667, 4000, 9000);
+PARAM(AspirationWindowsDepth,    7, 3, 10);
+PARAM(AspirationWindowsInitial, 11, 5, 30);
+PARAM(AspirationWindowsDelta,   17, 8, 40);
+PARAM(AspirationWindowsExpand, 6560, 4000, 9000);
 
 // Quiescence
-PARAM(DeltaPruningBias,    300, 100, 400);
+PARAM(DeltaPruningBias,    296, 100, 400);
 
 // Ordonnancement : rend SEE_VALUE commensurable à la capture history (±16384)
 PARAM(MvvLvaFactor, 16, 4, 32);
@@ -144,10 +144,10 @@ PARAM(HindsightExtMinReduction,  3,   0,   6);
 PARAM(HindsightExtEvalDiff,    -16, -50,  50);
 PARAM(HindsightRedMinDepth,      2,  -1,   6);
 PARAM(HindsightRedMinReduction,  1,  -2,   6);
-PARAM(HindsightRedEvalDiff,     49,   0, 120);
+PARAM(HindsightRedEvalDiff,     52,   0, 120);
 
 //  HINDSIGHT NMP
-PARAM(NMPHindsightMargin,      114,   1, 200);
+PARAM(NMPHindsightMargin,      113,   1, 200);
 
 
 
