@@ -47,11 +47,11 @@ bool verifParam(const std::string &name, int value, int min, int max, int step);
 // LMR Table (valeurs x100)
 PARAM(LMR_CaptureBase,      4, -100, 200);   // base -1.0 à +2.0
 PARAM(LMR_CaptureDivisor, 324,  200, 500);
-PARAM(LMR_QuietBase,      173,   75, 300);
-PARAM(LMR_QuietDivisor,   245,  150, 400);
+PARAM(LMR_QuietBase,      165,   75, 300);
+PARAM(LMR_QuietDivisor,   249,  150, 400);
 
 //  LATE MOVE REDUCTION
-PARAM(LMR_HistReductionDivisor, 5508, 3000, 8000);
+PARAM(LMR_HistReductionDivisor, 6350, 3000, 8000);
 PARAM(LMR_DeeperMargin, 45, 20, 60);
 PARAM(LMR_DeeperScale, 2, -1, 5);
 PARAM(LMR_ShallowerMargin, 11, 0, 20);
@@ -96,7 +96,7 @@ PARAM(SNMPDepth,                6,   2,  10);
 PARAM(SNMPMargin,              69,  50, 100);
 PARAM(SNMPCorrplexityScale,    31,   0, 128);
 
-// Correction History (constantes de Halogen)
+// Correction History
 PARAM(PawnCorrScale,         111,   64,  256);
 PARAM(PawnCorrMax,            62,   32,  128);
 PARAM(NonPawnCorrScale,      121,   64,  256);
@@ -108,11 +108,11 @@ PARAM(HistoryBonusScale,    382,  128,  512);
 PARAM(HistoryBonusOffset,   -66, -128,  128);
 PARAM(HistoryBonusMax,     2081, 1024, 4096);
 
-PARAM(HistoryMalusScale,    339,  128,  512);
+PARAM(HistoryMalusScale,    365,  128,  512);
 PARAM(HistoryMalusOffset,   -66, -128,  128);
-PARAM(HistoryMalusMax,     1633, 1024, 4096);
+PARAM(HistoryMalusMax,     1575, 1024, 4096);
 
-PARAM(FailLowMainHistCoef,   71,    0,  256);   // Bonus au coup adverse précédent sur fail low (constante de Clover, sur 128)
+PARAM(FailLowMainHistCoef,   71,    0,  256);   // Bonus au coup adverse précédent sur fail low (sur 128)
 
 //-------------------------------------------- Autres
 
